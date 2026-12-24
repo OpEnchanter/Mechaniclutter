@@ -1,0 +1,7 @@
+{
+  "itemGroup.mechaniclutter": "Example Mod Tab",
+  "block.mechaniclutter.example_block": "Example Block",
+  "item.mechaniclutter.example_item": "Example Item",
+  "mechaniclutter.createWorld.tab.customize": "Clutters",
+  "mechaniclutter.createWorld.clutters.button.test": "Test Button"
+}
