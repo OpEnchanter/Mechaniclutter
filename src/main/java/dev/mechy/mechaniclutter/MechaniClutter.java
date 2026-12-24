@@ -53,14 +53,27 @@ public class MechaniClutter {
                 List.of(
                     new ClutterManager.Clutter("benches", "Restful Benches", "Rest at benches or in bed to regain your health!"),
                     new ClutterManager.Clutter("gnomes", "Gnomish", "Gnomes invade your world with their over-the-counter hallucinogenics and crazy trades!"),
-                    new ClutterManager.Clutter("bubbles", "Saponification", "Blow bubbleoForge.EVENT_BUS.addListener(WorldCreationEves and have fun!"),
+                    new ClutterManager.Clutter("bubbles", "Saponification", "Blow bubbles and have fun!"),
                     new ClutterManager.Clutter("marshmallows", "Stargazer", "Gaze into the night sky"),
                     new ClutterManager.Clutter("music", "Ostinato", "Compact disks into cassettes and bring your own music into the game!"),
                     new ClutterManager.Clutter("giants", "They Might be Giants", "Giant overhaul (idk bro I haven't been told what the idea for this is)")
                 ),
-                0xabff8c
+            new ClutterManager.Gradient(0xabff8c, 0x8cabff)
+        );
+
+        ClutterManager.Addon winterAddon = new ClutterManager.Addon(
+            "winter",
+            "Mechaniclutter - Winter",
+            List.of(
+                new ClutterManager.Clutter("santa", "Santa", "Ho ho ho! Santa Claus enters your world!"),
+                new ClutterManager.Clutter("elves", "Elves", "Santa's little helpers join the fun!"),
+                new ClutterManager.Clutter("presents", "Presents", "Fun gifts in your world"),
+                new ClutterManager.Clutter("stockings", "Stockings", "Stockings full of gifts from Santa!")
+            ),
+            new ClutterManager.Gradient(0xe9e9ea, 0xa9a9ff)
         );
 
         ClutterManager.registerAddon(defaultAddon);
+        ClutterManager.registerAddon(winterAddon);
     }
 }

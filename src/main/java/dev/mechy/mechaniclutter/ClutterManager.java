@@ -11,9 +11,10 @@ import static dev.mechy.mechaniclutter.MechaniClutter.ENABLED_CLUTTERS;
 
 public final class ClutterManager {
     public record Clutter(String id, String name, String description) {}
-    public record Addon(String id, String name, List<Clutter> clutters, int color) {
+    public record Gradient(int startColor, int endColor) {}
+    public record Addon(String id, String name, List<Clutter> clutters, Gradient color) {
         public Addon(String id, String name, List<Clutter> clutters) {
-            this(id, name, clutters, 0xffffff);
+            this(id, name, clutters, new Gradient(0xffffff, 0xffffff));
         }
     }
 

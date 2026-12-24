@@ -16,9 +16,6 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import javax.annotation.Nullable;
-import javax.security.auth.callback.Callback;
-import java.util.HashMap;
-import java.util.Map;
 
 @Mixin(CreateWorldScreen.class)
 public abstract class CreateWorldTabMixin extends Screen {
